@@ -1,0 +1,6 @@
+{
+  "name": "Food Delivery Tracker",
+  "description": "Production-ready Java 21 and Maven Level 18 Collections Framework API project for a 30,000-record Food Delivery Tracker, paired with an interactive browser explorer and benchmark console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
